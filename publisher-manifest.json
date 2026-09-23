@@ -1,0 +1,122 @@
+{
+  "version": 2,
+  "template_version": "d39ce472eeb3cc3f10e7",
+  "page_size": 20,
+  "site_id": "f62129be0f8479863521e92c",
+  "owner": "yrpbpx",
+  "repo": "page-2c35d23766cfd2783a0a5b06",
+  "title": "酷连网络",
+  "mode": "repo",
+  "articles": [
+    {
+      "id": "2c35d23766cfd2783a0a5b06",
+      "a": "酷连网络",
+      "b": "2027官方最新地址导航",
+      "entity": "酷连网络",
+      "brand": "酷连网络",
+      "separator": "|",
+      "path": "index.html",
+      "hash": "418f73dad1bd1cd65b3e3b0308b9cd5cc32e725eda2d9d7e29ba7403fa23a817",
+      "content": {
+        "primary_entity": "酷连网络",
+        "keyword1": "酷连网络",
+        "keyword2": "2027官方最新地址导航",
+        "content": {
+          "AI_CLIENTS_INTRO": "按设备系统选择订阅客户端，桌面端优先 Clash Verge，移动端优先 Shadowrocket 或 Clash Meta。",
+          "AI_CLIENTS_TITLE": "按设备选择客户端",
+          "AI_CLOSING_TEXT": "先比较流量与设备数量，再按需长租，酷连网络让跨区连接更省心。",
+          "AI_CLOSING_TITLE": "按需订阅更省心",
+          "AI_DESCRIPTION": "，酷连网络提供基础版、旗舰版与团队版三档订阅，月付从 ¥15 起，年付可省两个月费用，适配电脑、手机与路由器多端使用。",
+          "AI_FEATURES_INTRO": "从套餐流量、在线设备数量和订阅周期三个维度挑选。",
+          "AI_FEATURES_TITLE": "选套餐看三点",
+          "AI_FEATURE_TEXT_1": "基础版 100GB 月流量、3 台设备，适合个人日常跨区访问。",
+          "AI_FEATURE_TEXT_2": "旗舰版 300GB 与 5 台设备，IPLC 专线适合游戏与流媒体。",
+          "AI_FEATURE_TEXT_3": "团队版 1000GB 与 20 台设备，支持企业定制路由与客户经理。",
+          "AI_FEATURE_TITLE_1": "流量档位",
+          "AI_FEATURE_TITLE_2": "设备数量",
+          "AI_FEATURE_TITLE_3": "团队扩展",
+          "AI_GUIDE_INTRO": "三步完成从选型到连接。",
+          "AI_GUIDE_TITLE": "三步开始使用",
+          "AI_HERO_INTRO": "酷连网络提供多档跨区加速订阅，覆盖日常浏览、流媒体与游戏场景，客户端支持桌面与移动设备，按流量与设备数灵活选择。",
+          "AI_HERO_SUBTITLE": "多档订阅灵活选，跨区连接更顺畅",
+          "AI_HIGHLIGHT_1": "月付最低 ¥15，年付仅 ¥150",
+          "AI_HIGHLIGHT_2": "旗舰版含 IPLC 专线游戏加速",
+          "AI_HIGHLIGHT_3": "最多支持 20 台设备同时在线",
+          "AI_PLANS_INTRO": "三档套餐按流量、设备数与线路差异划分，旗舰版额外提供 IPLC 专线与优先工单支持。",
+          "AI_PLANS_TITLE": "套餐对比",
+          "AI_STEP_TEXT_1": "根据日常流量、设备数量与预算，在基础版、旗舰版和团队版之间确定订阅档位。",
+          "AI_STEP_TEXT_2": "确认所用电脑或手机系统，查看对应客户端与最低系统版本要求。",
+          "AI_STEP_TEXT_3": "获取订阅链接后导入客户端，按客户端文档完成配置并连接节点。",
+          "AI_STEP_TITLE_1": "选定套餐",
+          "AI_STEP_TITLE_2": "查看适配",
+          "AI_STEP_TITLE_3": "配置订阅",
+          "AI_VISUAL_TITLE": "酷连网络订阅加速",
+          "AI_FAQ_ANSWER_1": "基础版适合单人轻量使用，每月100GB流量、3台设备。如果经常看流媒体或玩游戏，可以选旗舰版，流量更多且支持IPLC专线优化。",
+          "AI_FAQ_ANSWER_2": "通常按客户端文档导入订阅地址或配置链接即可，不同系统步骤略有差异。遇到问题可参考对应客户端说明，或通过工单联系协助。",
+          "AI_FAQ_ANSWER_3": "可以。基础版支持3台设备，旗舰版5台，团队版20台。多设备同时在线使用同一订阅即可，无需额外重复购买。",
+          "AI_FAQ_ANSWER_4": "选择套餐后在对应页面完成支付，订阅信息会同步到账户。年付方案比月付更划算，例如基础版年付150元。",
+          "AI_FAQ_ANSWER_5": "建议根据月均流量、同时在线设备数和用途判断。团队或家庭多设备场景可选团队版，个人高带宽需求选旗舰版。",
+          "AI_FAQ_INTRO": "订阅导入、设备限制与付费周期。",
+          "AI_FAQ_QUESTION_1": "基础版和旗舰版怎么选？",
+          "AI_FAQ_QUESTION_2": "订阅如何导入客户端？",
+          "AI_FAQ_QUESTION_3": "支持多台设备同时使用吗？",
+          "AI_FAQ_QUESTION_4": "如何付费和续费？",
+          "AI_FAQ_QUESTION_5": "不确定选哪个套餐怎么办？",
+          "AI_FAQ_TITLE": "常见问题"
+        },
+        "plans": [
+          {
+            "name": "基础版",
+            "price": "¥15/月",
+            "annual_price": "按年付仅需 ¥150/年",
+            "features": [
+              "每月 100GB 极速流量",
+              "支持 3 台设备同时在线",
+              "解锁基础流媒体",
+              "普通线路节点池"
+            ]
+          },
+          {
+            "name": "旗舰版",
+            "price": "¥35/月",
+            "annual_price": "按年付仅需 ¥350/年",
+            "featured": true,
+            "features": [
+              "每月 300GB 极速流量",
+              "支持 5 台设备同时在线",
+              "全节点原生流媒体解锁",
+              "IPLC 专线游戏加速优化",
+              "7x24 优先工单支持"
+            ]
+          },
+          {
+            "name": "团队版",
+            "price": "¥85/月",
+            "annual_price": "按年付仅需 ¥850/年",
+            "features": [
+              "每月 1000GB 极速流量",
+              "支持 20 台设备同时在线",
+              "VIP 专属高带宽节点",
+              "支持企业定制路由",
+              "专属客户经理服务"
+            ]
+          }
+        ],
+        "clients": []
+      }
+    }
+  ],
+  "domain": {
+    "apex": "dpugowz.cn",
+    "host": "dpugowz.cn"
+  },
+  "file_hashes": {
+    "index.html": "aa67c4c71c78c732ccdfdbe611112cedb665ded7f86e0b2cf10f68f0cce5fdfa",
+    "sitemap.xml": "705da4290203f8550d9a74d3591899a4a9a928599ff6fce1b646b2eecb80bbdc",
+    ".nojekyll": "12ae32cb1ec02d01eda3581b127c1fee3b0dc53572ed6baf239721a03d82e126",
+    "CNAME": "f1b43fd148c5a2a2d5f4e8d9469b07d7e84092be70ff743ca6b3900aa2bcb379",
+    "robots.txt": "dd4f9a8a0b0d64e334681d50b4ac85712e085e9e635bf267a5f4e7e47fdd0dc0",
+    "63b4bd047456450a182b79e7ece0a719.txt": "5850feaf3da6b60a3229881dca37c0681c22eb87de2cc9f79c639d5a635e582a"
+  },
+  "revision": "f1175a44e29c028a504222ace8177a48b9fd013ce08ae2db9b56fae95eb2e5a5"
+}
